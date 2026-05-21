@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beatrice Pomaah Appiah - Data Communication</title>
+  <meta name="description" content="Study summary on data communication by Beatrice Pomaah Appiah">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true">
+    <span id="reading-progress-bar"></span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Beatrice P. Appiah</a>
+      <div class="header-controls">
+        <button id="nav-toggle" class="nav-toggle" aria-controls="main-navigation" aria-expanded="false" aria-label="Open navigation menu">
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">Dark mode</button>
+      </div>
+      <nav id="main-navigation" class="main-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#telegraph" class="nav-link">Telegraph</a>
+        <a href="#fundamentals" class="nav-link">Fundamentals</a>
+        <a href="#advanced-topics" class="nav-link">Topics</a>
+        <a href="#timeline" class="nav-link">Timeline</a>
+        <a href="#resources" class="nav-link">Resources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero reveal">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Information Technology Study Summary</p>
+          <h1>Data Communication & Networking</h1>
+          <p class="lead">A polished study summary covering telegraph systems, signal transmission, protocols, and modern network applications.</p>
+          <div class="meta">
+            <div><strong>Name:</strong> Beatrice Pomaah Appiah</div>
+            <div><strong>ID:</strong> PUIT/24110020</div>
+          </div>
+          <div class="hero-ctas" aria-label="Page shortcuts">
+            <a class="btn" href="#about">About Me</a>
+            <a class="btn btn-outline" href="#telegraph">Telegraph</a>
+            <a class="btn btn-outline" href="#resources">Resources</a>
+          </div>
+        </div>
+
+        <aside class="portrait" aria-label="Student portrait">
+          <div class="portrait-frame">
+            <img src="resources/image.png" alt="Beatrice Pomaah Appiah">
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="feature-strip reveal" aria-label="Study highlights">
+      <div class="container stats-grid">
+        <article>
+          <span>6</span>
+          <p>Core sections</p>
+        </article>
+        <article>
+          <span>4</span>
+          <p>Advanced topics</p>
+        </article>
+        <article>
+          <span>1</span>
+          <p>Embedded assignment</p>
+        </article>
+        <article>
+          <span>24/7</span>
+          <p>Quick revision ready</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <div class="container">
+        <div class="section-heading">
+          <p class="subtitle">Short Bio</p>
+          <h2>About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-body">
+            <p>I am a student of Information Technology fascinated by how data travels between devices and across networks. I enjoy breaking down protocols, studying modulation techniques, and exploring how reliability and efficiency are achieved in real systems.</p>
+            <h3>What Inspires Me</h3>
+            <p>The evolution from telegraph systems to today's fiber-optic and packet-switched networks inspires me, particularly the elegant ways engineers solve reliability and capacity challenges.</p>
+          </div>
+          <div class="about-portrait">
+            <div class="portrait-frame small">
+              <img src="resources/image.png" alt="Beatrice portrait">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="telegraph" class="section section-alt reveal">
+      <div class="container">
+        <div class="section-heading">
+          <p class="subtitle">Communication History</p>
+          <h2>The Telegraph System</h2>
+        </div>
+        <div class="telegraph-grid">
+          <div class="telegraph-text">
+            <p>The telegraph converted electrical pulses into messages using Morse code. It laid the groundwork for modern long-distance communication.</p>
+            <ol>
+              <li>Operator sends dots and dashes through a key.</li>
+              <li>Electrical pulses travel along the wire.</li>
+              <li>Receiver translates pulses back to readable text.</li>
+            </ol>
+          </div>
+          <figure class="telegraph-visuals">
+            <img src="resources/Telegraph.jpeg" alt="Telegraph" class="telegraph-photo">
+            <figcaption>Vintage Morse telegraph</figcaption>
+            <svg class="telegraph-diagram" viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg" aria-label="Telegraph signal flow diagram">
+              <rect x="20" y="70" width="120" height="60" fill="#eaf7f0" stroke="#1f7a4f" rx="8" />
+              <text x="80" y="105" text-anchor="middle" font-size="12" fill="#1f7a4f">Key</text>
+              <line x1="140" y1="100" x2="300" y2="100" stroke="#38404a" stroke-width="3" stroke-linecap="round" />
+              <circle cx="360" cy="100" r="28" fill="#fff5e6" stroke="#b66a18" />
+              <text x="360" y="105" text-anchor="middle" font-size="12" fill="#9b5611">Coil</text>
+              <line x1="388" y1="100" x2="560" y2="100" stroke="#38404a" stroke-width="3" stroke-linecap="round" />
+              <rect x="520" y="70" width="60" height="60" rx="6" fill="#eaf2ff" stroke="#2568a8" />
+              <text x="550" y="105" text-anchor="middle" font-size="12" fill="#2568a8">Receiver</text>
+            </svg>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="fundamentals" class="section reveal">
+      <div class="container">
+        <div class="section-heading">
+          <p class="subtitle">Core Ideas</p>
+          <h2>Key Fundamentals</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <span class="card-icon">01</span>
+            <h3>Signal Transmission</h3>
+            <p>Signals carry information as analog or digital waveforms across physical media.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon">02</span>
+            <h3>Modulation</h3>
+            <p>Modulation maps information onto carrier waves such as AM, FM, and QAM for transmission.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon">03</span>
+            <h3>Protocols</h3>
+            <p>Rules like TCP/IP and Ethernet help data move reliably and efficiently between systems.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="advanced-topics" class="section section-alt reveal">
+      <div class="container">
+        <div class="section-heading">
+          <p class="subtitle">Advanced Study Cards</p>
+          <h2>Important Communication Topics</h2>
+        </div>
+        <div class="flip-grid" aria-label="Flip cards for advanced topics">
+          <article class="flip-card" tabindex="0" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-face flip-card-front">
+                <span class="topic-tag">Layered networks</span>
+                <h3>OSI Model</h3>
+                <p>The OSI model explains network communication in seven layers, from physical signals up to user applications.</p>
+                <span class="flip-hint">Click to flip</span>
+              </div>
+              <div class="flip-card-face flip-card-back">
+                <h3>OSI Model Details</h3>
+                <p>The seven layers are Physical, Data Link, Network, Transport, Session, Presentation, and Application.</p>
+                <ul>
+                  <li>Lower layers handle cables, frames, MAC addressing, IP addressing, routing, and packet movement.</li>
+                  <li>Upper layers manage reliable conversations, data formatting, encryption support, and application services.</li>
+                  <li>It helps troubleshoot networks by locating whether a fault is in hardware, addressing, transport, or software.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card" tabindex="0" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-face flip-card-front">
+                <span class="topic-tag">Space communication</span>
+                <h3>Satellites</h3>
+                <p>Satellites support communication over long distances where cables, cell towers, or fiber links may be unavailable.</p>
+                <span class="flip-hint">Click to flip</span>
+              </div>
+              <div class="flip-card-face flip-card-back">
+                <h3>Satellite Details</h3>
+                <p>A satellite receives an uplink signal from Earth, processes or amplifies it, and sends a downlink signal to another area.</p>
+                <ul>
+                  <li>Geostationary satellites cover large regions but have higher delay because they orbit far from Earth.</li>
+                  <li>Low Earth orbit satellites reduce delay and are useful for broadband internet and mobile coverage.</li>
+                  <li>They are valuable for broadcasting, navigation, weather monitoring, emergency communication, and remote networking.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card" tabindex="0" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-face flip-card-front">
+                <span class="topic-tag">Secure messaging</span>
+                <h3>PGP</h3>
+                <p>PGP, or Pretty Good Privacy, protects messages and files using encryption, digital signatures, and key pairs.</p>
+                <span class="flip-hint">Click to flip</span>
+              </div>
+              <div class="flip-card-face flip-card-back">
+                <h3>PGP Details</h3>
+                <p>PGP combines symmetric encryption for speed with public-key encryption for secure key exchange.</p>
+                <ul>
+                  <li>The sender encrypts data so only the recipient with the matching private key can read it.</li>
+                  <li>Digital signatures prove who sent the message and show whether the content was changed.</li>
+                  <li>It is commonly used for secure email, file protection, identity verification, and trusted software releases.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card" tabindex="0" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-face flip-card-front">
+                <span class="topic-tag">Data protection</span>
+                <h3>Cryptography</h3>
+                <p>Cryptography secures information by converting readable data into protected forms that only authorized users can access.</p>
+                <span class="flip-hint">Click to flip</span>
+              </div>
+              <div class="flip-card-face flip-card-back">
+                <h3>Cryptography Details</h3>
+                <p>Cryptography supports confidentiality, integrity, authentication, and non-repudiation in communication systems.</p>
+                <ul>
+                  <li>Symmetric encryption uses one shared key and is fast for protecting large amounts of data.</li>
+                  <li>Asymmetric encryption uses public and private keys, making secure exchange possible over open networks.</li>
+                  <li>Hashing creates fixed fingerprints used to detect tampering, store passwords safely, and verify files.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="section section-alt reveal">
+      <div class="container">
+        <div class="section-heading">
+          <p class="subtitle">Evolution</p>
+          <h2>From Wires to Networks</h2>
+        </div>
+        <div class="timeline">
+          <article>
+            <span>Telegraph</span>
+            <p>Electrical pulses made long-distance text communication possible.</p>
+          </article>
+          <article>
+            <span>Telephone</span>
+            <p>Analog voice signals expanded real-time personal communication.</p>
+          </article>
+          <article>
+            <span>Packet Networks</span>
+            <p>Data began moving in packets through routed network systems.</p>
+          </article>
+          <article>
+            <span>Modern Internet</span>
+            <p>Fiber optics, wireless systems, and protocols connect billions of devices.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="resources" class="section reveal">
+      <div class="container">
+        <div class="section-heading">
+          <p class="subtitle">Study Materials</p>
+          <h2>Resources & Assignment</h2>
+        </div>
+        <ul class="resource-list">
+          <li><a href="resources/Assignment.pdf" target="_blank" rel="noopener">Open Assignment (PDF, new tab)</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Data_communication" target="_blank" rel="noopener">Data Communication - Wikipedia</a></li>
+          <li><a href="#video">Data Communication Video</a></li>
+        </ul>
+
+        <div class="embed-area">
+          <h3>Embedded Assignment</h3>
+          <object data="resources/Assignment.pdf" type="application/pdf" width="100%" height="600">
+            <p>Your browser cannot display the PDF. <a href="resources/Assignment.pdf" target="_blank">Open assignment (PDF) in new tab</a>.</p>
+          </object>
+        </div>
+
+        <div id="video" class="video-embed">
+          <h3>Video Tutorial</h3>
+          <iframe width="100%" height="450" src="https://www.youtube.com/embed/VDkYgGGtDnc?si=PhM-o5nsRmHf9Uqh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">Top</button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Beatrice Pomaah Appiah</div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#resources">Resources</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
